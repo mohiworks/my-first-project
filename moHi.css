@@ -1,0 +1,23 @@
+.cmobile{
+padding: 10px;
+border: 1px solid rgb(255, 0, 0);
+border-radius: 10px rgb(166, 255, 0);
+}
+
+
+.cbutton{
+     background-color: brown;
+padding:  10px 20px;
+border: 10px solid rgb(0, 26, 255) ;
+border-radius: 10px;
+margin-top: 15px ;
+cursor: pointer;
+}
+
+.div-login{
+     text-align: center;
+}
+
+html{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serifs;
+}

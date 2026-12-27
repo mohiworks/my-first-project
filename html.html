@@ -1,0 +1,49 @@
+<html>
+
+    <head>
+<link rel="stylesheet" href="moHi.css">
+</head>
+
+
+
+<body>
+    <div class="div-login">
+         <h1>
+          Login
+         </h1>
+
+         <br>
+        <input id="imobile" type="tel" class="cmobile"  maxlength="11">
+        <br>
+        <button onclick="login()" class="cbutton">
+              Enter
+        </button>
+    </div>
+
+  
+<script>
+
+
+
+
+
+function login(){
+
+
+     let text = "Hello world!";
+     let result = text.substring(0, 4);
+
+    alert(result);
+
+    var mobile = document.getElementById("imobile").value ;alert(mobile.length);
+
+
+if (mobile.length <11 || mobile.length >11){
+     alert(" کاربر گرامی شماره موبایل وارد شده اشتباه است");
+}
+
+  
+}
+</script>
+</body>
+</html>
